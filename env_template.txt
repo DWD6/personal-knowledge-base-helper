@@ -1,0 +1,18 @@
+# 智谱清言API密钥
+ZHIPUAI_API_KEY=your_api_key_here
+
+# 智谱清言模型名称（可选，默认为glm-4）
+ZHIPUAI_MODEL=glm-4
+
+# 文档路径（可选，默认为项目目录下的PDF文件）
+DOCUMENT_PATH=E:\cursor-study\大语言模型基础与实践学习笔记.pdf
+
+# 向量数据库路径（可选）
+VECTOR_DB_PATH=./vector_db
+
+# 文本分块大小（可选）
+CHUNK_SIZE=1000
+CHUNK_OVERLAP=200
+
+# 检索返回的文档数量（可选）
+TOP_K=3
