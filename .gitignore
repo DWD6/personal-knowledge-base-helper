@@ -48,3 +48,8 @@ Thumbs.db
 
 # Streamlit
 .streamlit/
+
+# 排除所有PDF文件（核心）
+*.pdf
+# 确保具体文件名也被排除（双重保险）
+大语言模型基础与实践学习笔记.pdf
